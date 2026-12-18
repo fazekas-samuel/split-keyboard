@@ -1,0 +1,20 @@
+# Archive
+archive
+
+# KiCad
+*-backups/
+*.bak
+*-bak
+*.kicad_prl
+*-cache.lib
+fp-info-cache
+_autosave-*
+
+# Generated CAD output
+*.stl
+*.3mf
+
+# Rust
+firmware/target/
+
+
