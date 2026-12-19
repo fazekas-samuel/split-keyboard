@@ -54,3 +54,11 @@
 - **Date**: 2026.12.18
 - **Depends on**: D2, D4
 - **Note**: Needs research
+
+## **D8**: Thumb Cluster
+- **Status**: Open
+- **Date**: 2026.12.19
+- **Depends on**: D1, D2
+- **Options**:
+    - stacked-thumbs
+    - thumb-row
