@@ -1,6 +1,10 @@
 # Archive
 archive
 
+# CAD files
+*.dxf
+*.sc
+
 # KiCad
 *-backups/
 *.bak
