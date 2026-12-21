@@ -56,9 +56,18 @@
 - **Note**: Needs research
 
 ## **D8**: Thumb Cluster
-- **Status**: Open
-- **Date**: 2026.12.19
+- **Status**: Decided
+- **Date**: 2026.12.21
 - **Depends on**: D1, D2
-- **Options**:
-    - stacked-thumbs
-    - thumb-row
+- **Reason**: In the plate test (F1) the upper thumb key on stacked-thumbs was hard to reach. thumb-row had no such problem.
+- **Alternatives**: stacked-thumbs
+
+## **D9**: Thumb-Operated Trackpad
+- **Status**: Decided
+- **Date**: 2026.12.21
+- **Depends on**: D8
+- **Reason**: The thumb is very mobile and good at pointing. The pointer can be used without moving the wrist
+              or leaving the home row.
+- **Alternatives**: Larger trackpad used with the fingers, Trackball, Trackpoint, No pointing device
+- **Consequences**: The trackpad's size and position are limited by the thumb's reach. It takes the place of keys
+                    in that half's thumb cluster, so that cluster is shifted.
