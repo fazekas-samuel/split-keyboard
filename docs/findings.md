@@ -1,6 +1,6 @@
 # Findings
 ## **F1**: First Plate Test
-- **Date**: 2026.12.21
+- **Date**: 2026.12.20
 - **Tested**: `stacked-thumbs` and `thumb-row` as PLA plates with switches and caps, at `fc8ec68`
 - **Relates to**: D8, D9
 - **Setup**: Typing, no input. A 2.5" SSD as a smooth stand-in surface for the trackpad.
